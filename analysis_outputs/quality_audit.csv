@@ -1,0 +1,21 @@
+rule,flagged_rows,excluded_from_revenue,excluded_from_profit,changed_rows,treatment
+missing_unit_price,4,4,4,0,See cleaning policy
+missing_unit_cost,4,0,4,0,See cleaning policy
+missing_customer_rating,20,0,0,0,See cleaning policy
+invalid_transaction_id,0,0,0,0,See cleaning policy
+duplicate_transaction_id,10,10,10,0,See cleaning policy
+invalid_day_index,0,0,0,0,See cleaning policy
+unknown_outlet_code,2,2,2,0,See cleaning policy
+unknown_product_code,0,0,0,0,See cleaning policy
+unknown_category_code,0,0,0,0,See cleaning policy
+category_mapping_mismatch,4,4,4,0,See cleaning policy
+unknown_payment_code,0,0,0,0,See cleaning policy
+invalid_quantity,4,4,4,0,See cleaning policy
+invalid_unit_price,2,2,2,0,See cleaning policy
+negative_unit_cost,2,0,2,0,See cleaning policy
+impossible_discount,2,2,2,0,See cleaning policy
+negative_stock,0,0,0,0,See cleaning policy
+invalid_customer_rating,3,0,0,0,See cleaning policy
+zero_stock_with_sale,5,0,0,0,See cleaning policy
+high_price_review,3,0,0,0,See cleaning policy
+high_discount_review,5,0,0,0,See cleaning policy
